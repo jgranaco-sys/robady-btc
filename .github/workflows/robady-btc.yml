@@ -1,7 +1,7 @@
 name: Robady Bitcoin
 on:
   schedule:
-    - cron: "4,34 * * * *"        # cada 30 min, 4 min después del cierre de cada vela de 30 min (UTC)
+    - cron: "3,33 * * * *"        # cada 30 min, 3 min después del cierre de cada vela de 30 min (UTC)
   workflow_dispatch:
     inputs:
       prueba:
