@@ -1,0 +1,62 @@
+{
+ "posicion": null,
+ "cerradas": [],
+ "dias": {
+  "2026-12-29": {
+   "estado": "abrio_fuera",
+   "poc": 48603.52,
+   "vah": 48859.59,
+   "val": 48241.48,
+   "tendencia": -1,
+   "lado": null,
+   "t_senal": null,
+   "apertura": 49024.36,
+   "nota": null
+  },
+  "2026-12-30": {
+   "estado": "contra_tendencia",
+   "poc": 48118.88,
+   "vah": 48893.25,
+   "val": 47798.18,
+   "tendencia": -1,
+   "lado": 1,
+   "t_senal": "2026-12-30T11:00:00+00:00",
+   "apertura": 48074.97,
+   "nota": null
+  },
+  "2026-12-31": {
+   "estado": "abrio_fuera",
+   "poc": 48718.68,
+   "vah": 49146.85,
+   "val": 48192.64,
+   "tendencia": -1,
+   "lado": null,
+   "t_senal": null,
+   "apertura": 49999.99,
+   "nota": null
+  },
+  "2027-01-01": {
+   "estado": "abrio_fuera",
+   "poc": 51029.49,
+   "vah": 51466.22,
+   "val": 50029.23,
+   "tendencia": -1,
+   "lado": null,
+   "t_senal": null,
+   "apertura": 49382.95,
+   "nota": null
+  },
+  "2027-01-02": {
+   "estado": "abrio_fuera",
+   "poc": 49222.19,
+   "vah": 49657.06,
+   "val": 48523.77,
+   "tendencia": -1,
+   "lado": null,
+   "t_senal": null,
+   "apertura": 47381.01,
+   "nota": null
+  }
+ },
+ "ultima_corrida": "2027-01-02T13:03+00:00"
+}
